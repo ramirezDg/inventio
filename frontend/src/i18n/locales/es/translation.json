@@ -1,0 +1,31 @@
+{
+    "auth": {
+        "welcome": "Bienvenido",
+        "login": "Iniciar sesión",
+        "email": "Correo electrónico",
+        "password": "Contraseña",
+        "EnterPassword": "Ingrese su contraseña",
+        "keepLoggedIn": "Mantener sesión iniciada",
+        "forgotPassword": "¿Olvidaste tu contraseña?",
+        "signIn": "Iniciar sesión",
+        "dontHaveAccount": "¿No tienes una cuenta?",
+        "signUp": "Regístrate"
+    },
+    "validation": {
+        "required": "Este campo es obligatorio",
+        "invalidEmail": "Correo electrónico no válido",
+        "minLength": "La contraseña debe tener al menos 6 caracteres"
+    },
+    "userDropdown": {
+        "EditProfile": "Editar perfil",
+        "AccountSettings": "Configuración de la cuenta",
+        "Support": "Soporte",
+        "SignOut": "Cerrar sesión"
+    },
+    "sideBar": {
+        "Dashboard": "Tablero",
+        "Calendar": "Calendario",
+        "UserProfile": "Perfil de usuario",
+        "registerUsers": "Registrar usuarios"
+    }
+}

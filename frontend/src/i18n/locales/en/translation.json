@@ -1,0 +1,31 @@
+{
+    "auth": {
+        "welcome": "Welcome",
+        "login": "Login",
+        "email": "Email",
+        "password": "Password",
+        "EnterPassword": "Enter your password",
+        "keepLoggedIn": "Keep me logged in",
+        "forgotPassword": "Forgot password?",
+        "signIn": "Sign in",
+        "dontHaveAccount": "Don't have an account?",
+        "signUp": "Sign up"
+    },
+    "validation": {
+        "required": "This field is required",
+        "invalidEmail": "Invalid email",
+        "minLength": "Password must be at least 6 characters"
+    },
+    "userDropdown": {
+        "EditProfile": "Edit Profile",
+        "AccountSettings": "Account Settings",
+        "Support": "Support",
+        "SignOut": "Sign Out"
+    },
+    "sideBar": {
+        "Dashboard": "Dashboard",
+        "Calendar": "Calendar",
+        "UserProfile": "User Profile",
+        "registerUsers": "Register Users"
+    }
+}
