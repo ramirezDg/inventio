@@ -18,6 +18,7 @@ import Blank from "./pages/Blank";
 import AppLayout from "./layout/AppLayout";
 import { ScrollToTop } from "./components/common/ScrollToTop";
 import Home from "./pages/Dashboard/Home";
+import Products from "./pages/Products/Products";
 
 export default function App() {
   return (
@@ -29,6 +30,8 @@ export default function App() {
           <Route index path="/" element={<SignIn />} />
           <Route element={<AppLayout />}>
             <Route index path="/home" element={<Home />} />
+
+            <Route path="/products" element={<Products />} />
 
             {/* Others Page */}
             <Route path="/profile" element={<UserProfiles />} />

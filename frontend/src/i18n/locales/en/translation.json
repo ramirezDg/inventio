@@ -1,4 +1,5 @@
 {
+    "home": "Home",
     "auth": {
         "welcome": "Welcome",
         "login": "Login",
@@ -26,6 +27,8 @@
         "Dashboard": "Dashboard",
         "Calendar": "Calendar",
         "UserProfile": "User Profile",
-        "registerUsers": "Register Users"
+        "users": "Register Users",
+        "products": "Products",
+        "materials": "Materials"
     }
 }

@@ -45,18 +45,23 @@ const AppSidebar: React.FC = () => {
     },
     {
       icon: <CalenderIcon />,
-      name: "Calendar",
-      path: "/calendar",
+      name: t("sideBar.products"),
+      path: "/products",
+    },
+    {
+      icon: <CalenderIcon />,
+      name: t("sideBar.materials"),
+      path: "/inputs",
     },
     {
       icon: <UserCircleIcon />,
-      name: "User Profile",
+      name: t("sideBar.UserProfile"),
       path: "/profile",
     },
     {
       icon: <GroupIcon />,
-      name: t("sideBar.registerUsers"),
-      path: "/profile",
+      name: t("sideBar.users"),
+      path: "/users",
     },
     {
       name: "Forms",
